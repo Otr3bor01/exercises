@@ -1,0 +1,16 @@
+Basic concepts:
+
+F = m*a
+g = G*M/(R^2)
+
+Structure:
+    Engine: c++
+    Interface: Python
+
+
+Phases:
+    1. Python with Pygame for the prototype
+    2. Basic physics
+    3. C++ Engine
+    4. Binding
+    5. Graphic UI
